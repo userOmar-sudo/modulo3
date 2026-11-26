@@ -1,0 +1,254 @@
+/* ==========================================
+   CONFIGURACIÓN GENERAL Y ESTILO LIMPIO
+   ========================================== */
+:root {
+    --bg-main: #f0f4f8;       /* Fondo general suave y moderno */
+    --card-bg: #ffffff;       /* Fondo blanco para las tarjetas de contenido */
+    --text-main: #1e293b;     /* Texto principal oscuro para máxima legibilidad */
+    --text-muted: #64748b;    /* Texto secundario equilibrado */
+    --primary-color: #2563eb; /* Azul vibrante y llamativo */
+    --accent-color: #0ea5e9;  /* Cian brillante para acentos */
+    --border-color: #e2e8f0;
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 1. Definimos la animación que cambiará las imágenes de fondo */
+@keyframes rotarFondo {
+    0% {
+        /* Primera imagen tecnológica usando ruta relativa */
+        background-image: linear-gradient(rgba(11, 15, 25, 0.88), rgba(11, 15, 25, 0.92)), url('../img/imagen1.jpg');
+    }
+    33% {
+        /* Segunda imagen tecnológica usando ruta relativa */
+        background-image: linear-gradient(rgba(11, 15, 25, 0.88), rgba(11, 15, 25, 0.92)), url('../img/imagen2.jpg');
+    }
+    66% {
+        /* Tercera imagen tecnológica usando ruta relativa */
+        background-image: linear-gradient(rgba(11, 15, 25, 0.88), rgba(11, 15, 25, 0.92)), url('../img/imagen3.jpg');
+    }
+    100% {
+        /* Regresa a la primera para hacer el ciclo infinito */
+        background-image: linear-gradient(rgba(11, 15, 25, 0.88), rgba(11, 15, 25, 0.92)), url('../img/imagen1.jpg');
+    }
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Llamamos a la animación de rotación (dura 18 segundos en total el ciclo) */
+    animation: rotarFondo 18s infinite ease-in-out;
+    
+    /* Propiedades clave para que el fondo cubra toda la pantalla y sea moderno/flotante */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; 
+    color: var(--text-main);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ==========================================
+   ENCABEZADO Y NAVEGACIÓN
+   ========================================== */
+header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #1e293b 100%);
+    border-bottom: 4px solid var(--accent-color);
+    padding: 2.5rem 1rem;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    color: #ffffff; /* Blanco puro para máxima visibilidad */
+    font-size: 1.1rem;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5); /* Sombra sutil para destacar */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: var(--transition);
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+nav a:hover {
+    background-color: var(--primary-color);
+    color: #ffffff;
+}
+
+/* ==========================================
+   CONTENIDO PRINCIPAL Y TARJETAS CON FONDO BLANCO
+   ========================================== */
+main {
+    flex: 1;
+    max-width: 1000px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+}
+
+section {
+    margin-bottom: 3rem;
+}
+
+h2 {
+    color: var(--primary-color);
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+h2::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 60px;
+    height: 4px;
+    background-color: var(--accent-color);
+    border-radius: 2px;
+}
+
+/* Subtítulos llamativos con una línea de acento */
+h3 {
+    color: #0f172a;
+    font-size: 1.3rem;
+    margin-bottom: 0.8rem;
+    border-left: 4px solid var(--primary-color);
+    padding-left: 10px;
+}
+
+p, li {
+    margin-bottom: 1rem;
+    color: var(--text-muted);
+}
+
+ul {
+    padding-left: 1.5rem;
+}
+
+/* Las tarjetas ahora tienen fondo blanco contrastado tal como se recomendó */
+article, .contenedor-formulario, .bienvenida {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: var(--transition);
+}
+
+article:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* ==========================================
+   ESTILO PARA LAS IMÁGENES ASOCIADAS AL TEMA
+   ========================================== */
+.imagen-ilustrativa {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    display: block;
+    margin: 1rem auto;
+    border-radius: 8px;
+}
+
+/* Cuadrícula de tarjetas (Recursos/Amenazas) */
+.tarjetas-amenazas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+/* ==========================================
+   FORMULARIOS
+   ========================================== */
+.contenedor-formulario {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 0.4rem;
+    color: var(--text-main);
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 0.8rem;
+    background-color: #f8fafc;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    color: var(--text-main);
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+button[type="submit"] {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    font-weight: bold;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: var(--transition);
+    font-size: 1rem;
+}
+
+button[type="submit"]:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* ==========================================
+   PIE DE PÁGINA
+   ========================================== */
+footer {
+    background-color: #0f172a;
+    text-align: center;
+    padding: 1.5rem;
+    border-top: 1px solid var(--border-color);
+    color: #94a3b8;
+    font-size: 0.9rem;
+}

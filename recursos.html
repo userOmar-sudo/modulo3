@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciberseguridad para Todos - Recursos y Amenazas</title>
+    <link rel="stylesheet" href="css\style.css">
+</head>
+<body>
+
+    <!-- Encabezado y Navegación del sitio -->
+    <header>
+        <h1>Ciberseguridad para Todos</h1>
+        <p>Aprende, protege y responde en la era digital</p>
+        
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="acerca.html">Acerca de / Historia</a></li>
+                <li><a href="recursos.html">Recursos / Amenazas</a></li>
+                <li><a href="contacto.html">Contacto y Evaluación</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main>
+        <section>
+            <h2>Amenazas Comunes en la Red y Cómo Prevenirlas</h2>
+            <p>En el uso diario de internet, nos enfrentamos a diversos ciberdelitos y riesgos que buscan comprometer nuestra información personal y financiera[cite: 4]. Conocerlos es el primer paso para defendernos:</p>
+
+            <div class="tarjetas-amenazas">
+                <article>
+                    <h3>Phishing (Suplantación de identidad)</h3>
+                    <p>Los ciberdelincuentes envían correos electrónicos falsos que parecen provenir de empresas legítimas (bancos, redes sociales) para engañar al usuario y robar sus contraseñas o datos bancarios[cite: 4].</p>
+                    <img src="img/phishing.jpg" alt="Ilustración de seguridad y contraseñas" class="imagen-ilustrativa">
+                    <h3>Como identificarlo</h3>
+                    <p>Correos electrónicos o mensajes que crean un sentido de urgencia ("Tu cuenta sera bloqueada!").</p>
+                    <p>URLs que se parecen a las originales, pero tienen pequeñas diferencias.</p>
+                    <p>Solicitudes de información personal.</p>
+                    <h3>Consejo</h3>
+                    <p>No hagas clic en enlaces sospechosos y verifica siempre la autenticidad del remitente.</p>
+                    <img src="img/phishing2.jpg" alt="Ilustración de seguridad y contraseñas" class="imagen-ilustrativa">
+                </article>
+
+                <article>
+                    <h3>Ransomware (Secuestro de datos)</h3>
+                    <p>Es un programa malicioso que cifra los archivos de un equipo o dispositivo de forma que el usuario pierda el acceso, exigiendo posteriormente un rescate económico a cambio de la clave de descifrado[cite: 4].</p>
+                    <img src="img/ramsonware.jpg" alt="Ilustración de seguridad y contraseñas" class="imagen-ilustrativa">
+                    <h3>Ejemplo practico - ataque de Ransomware</h3>
+                    <p>1. TTPS:</p>
+                    <p>TACTICA: acceso inicial (Ej: phishing con adjunto malicioso). TECNICA: ejecución de script (T1064) para desplegar el ransomware.</p>
+                    <P>2. Herramientas: Ryuk ransomware, PowerShell.</P>
+                    <p>3. Artefactos de red: conexiones a IPs en Rusia o paises de alto riesgo.</p>
+                    <p>4. Dominios: decrypt-payment[.] top (para exigir rescate).</p>
+                    <p>5. Hash del archivo: SHA-256>8a3d9e... (identifca el ransomware).</p>
+                </article>
+
+                <article>
+                    <h3>Malware y Virus</h3>
+                    <p>Software dañino que se introduce en los ordenadores o smartphones (a través de descargas de sitios desconocidos o archivos adjuntos sospechosos) para causar daños o robar información[cite: 4].</p>
+                    <img src="img/malware.jpg" alt="Ilustración de seguridad y contraseñas" class="imagen-ilustrativa">
+                    <h3>Recomendaciones</h3>
+                    <p>Instala un buen antivirus y manten el software actualizado.</p>
+                    <p>Evita descargar archivos de fuentes desconocidas.</p>
+                    <p>Configura contraseñas o PINs en todos tus dispositivos.</p>
+                    <img src="img/malware1.jpg" alt="Ilustración de seguridad y contraseñas" class="imagen-ilustrativa">
+                </article>
+            </div>
+        </section>
+
+        <section>
+            <h2>Herramientas y Recomendaciones Prácticas</h2>
+            <article>
+                <h3>¿Qué es VirusTotal?</h3>
+                <p>Para democratizar la ciberseguridad, existen plataformas gratuitas como <strong>VirusTotal</strong> (gestionada por Google), la cual permite analizar archivos, enlaces (URLs) o direcciones IP sospechosas revisándolos con más de 70 antivirus simultáneamente para generar un informe detallado[cite: 4].</p>
+                <img src="img/virus total.jpg" alt="Ilustración de seguridad y contraseñas" class="imagen-ilustrativa">
+            </article>
+
+            <article>
+                <h3>Medidas de Seguridad Básicas para Todos</h3>
+                <ul>
+                    <li><strong>Contraseñas robustas:</strong> Utiliza frases largas (ej. "CafeConLeche$2024") en lugar de combinaciones simples o fechas de cumpleaños[cite: 4].</li>
+                </ul>
+                <div class="contenedor-imagenes">
+                    <img src="img/facil.jpg" alt="Ilustración de seguridad y contraseñas">
+                    <img src="img/segura.jpg" alt="Ilustración de seguridad y contraseñas">
+                </div>
+                <ul>
+                   <li><strong>Actualizaciones obligatorias:</strong> Mantén tu sistema operativo y tus aplicaciones al día; aplicar parches elimina un gran porcentaje de las vulnerabilidades explotables[cite: 4].</li> 
+                </ul>
+                 <img src="img/sistema operativo1.jpg" alt="Ilustración de seguridad y contraseñas" class="imagen-ilustrativa">
+                <ul>
+                    <li><strong>Autenticación Multifactor (MFA):</strong> Combina algo que sabes (contraseña) con algo que tienes (un token o código en el móvil) para bloquear la gran mayoría de intentos de phishing[cite: 4].</li>
+                </ul>
+                <img src="img/mfa.jpg" alt="Ilustración de seguridad y contraseñas" class="imagen-ilustrativa">
+            </article>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2026 - Proyecto Educativo de Ciberseguridad para el Público en General.</p>
+    </footer>
+
+</body>
+</html>
